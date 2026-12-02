@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/dist/
+*.log
+
+# Secrets and local data: NEVER commit these
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db.backup
+*.sqlite3
+uploads/
+legacy/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

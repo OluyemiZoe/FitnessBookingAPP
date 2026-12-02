@@ -1,0 +1,28 @@
+[project]
+name = "fitnessbookingapp"
+version = "1.0.0"
+description = "Backend API for booking fitness classes"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.141.1",
+    "pydantic>=2.13.5",
+    "sqlmodel>=0.0.42",
+    "pwdlib[argon2]>=0.3.0",
+    "pyjwt>=2.8.0",
+    "email-validator>=2.0.0",
+    "python-multipart>=0.0.9",
+    "google-auth>=2.30.0",
+    "requests>=2.31.0",
+    "tzdata>=2024.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.28.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
