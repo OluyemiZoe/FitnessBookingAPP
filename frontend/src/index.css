@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  button:not(:disabled),
+  [role="button"],
+  select,
+  label[for] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  a {
+    transition: color 150ms ease, opacity 150ms ease;
+  }
+}
+
+/* Table rows light up under the mouse. */
+tbody tr {
+  transition: background-color 150ms ease;
+}
+
+tbody tr:hover {
+  background-color: rgb(245 243 255 / 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
